@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>My Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            padding:20px;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:auto;
+        }
+
+        section{
+            background:white;
+            margin-bottom:20px;
+            border-radius:10px;
+            padding:30px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* ABOUT */
+        .about{
+            text-align:center;
+            height:300px;
+
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .profile{
+            width:120px;
+            height:120px;
+            border-radius:50%;
+            background:#ccc;
+            margin-bottom:15px;
+        }
+
+        .about h1{
+            margin-bottom:10px;
+        }
+
+        /* SKILLS AND HOBBIES */
+        .row{
+            display:flex;
+            gap:20px;
+        }
+
+        .box{
+            flex:1;
+            min-height:250px;
+        }
+
+        .box h2{
+            margin-bottom:15px;
+        }
+
+        ul{
+            list-style:none;
+        }
+
+        ul li{
+            margin-bottom:10px;
+            background:#eaeaea;
+            padding:10px;
+            border-radius:5px;
+        }
+
+        /* ACHIEVEMENTS */
+        .achievements{
+            min-height:250px;
+        }
+
+        .achievements h2{
+            margin-bottom:15px;
+        }
+
+        /* CONTACT */
+        .contact{
+            text-align:center;
+            min-height:150px;
+        }
+
+        .contact h2{
+            margin-bottom:20px;
+        }
+
+        .contact p{
+            margin-bottom:10px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:768px){
+            .row{
+                flex-direction:column;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ABOUT ME -->
+        <section class="about">
+            <div class="profile"></div>
+
+            <h1>ABOUT ME</h1>
+
+            <p>
+                Hi! I'm Clyde, a BSIT student who loves web development
+                and designing websites.
+            </p>
+        </section>
+
+        <!-- SKILLS + HOBBIES -->
+        <div class="row">
+
+            <!-- SKILLS -->
+            <section class="box">
+                <h2>SKILLS</h2>
+
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Canva Editing</li>
+                </ul>
+            </section>
+
+            <!-- HOBBIES -->
+            <section class="box">
+                <h2>HOBBIES</h2>
+
+                <ul>
+                    <li>Gaming</li>
+                    <li>Watching Movies</li>
+                    <li>Listening to Music</li>
+                    <li>Traveling</li>
+                </ul>
+            </section>
+
+        </div>
+
+        <!-- ACHIEVEMENTS -->
+        <section class="achievements">
+            <h2>ACHIEVEMENTS</h2>
+
+            <ul>
+                <li>Completed Java Activities</li>
+                <li>Created Portfolio Website</li>
+                <li>Participated in School Projects</li>
+            </ul>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact">
+            <h2>CONTACT</h2>
+
+            <p>Email: clyde@email.com</p>
+            <p>Facebook: facebook.com/clyde</p>
+            <p>GitHub: github.com/clyde</p>
+        </section>
+
+    </div>
+
+</body>
+</html>
