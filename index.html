@@ -207,6 +207,12 @@
         Hi! I'm Clyde, a BSIT student who loves web development
         and designing websites.
     </p>
+    <div class="menu-buttons">
+    <a href="#skills">💻 Skills</a>
+    <a href="#hobbies">🎮 Hobbies</a>
+    <a href="#achievements">🏆 Achievements</a>
+    <a href="#contact">📞 Contact</a>
+</div>
 
     <button id="themeBtn" onclick="toggleTheme()">
         Dark Mode
@@ -217,46 +223,52 @@
 <!-- SKILLS + HOBBIES -->
 <div class="row">
 
-    <section class="box">
-        <h2>SKILLS</h2>
+    <section class="box" id="skills">
+    <h2>SKILLS</h2>
         <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Canva Editing</li>
+            <li>Quick learner with strong attention to detail</li>
+            <li>Adaptability and willingness to learn</li>
+            <li>Good communication and teamwork skills</li>
+            <li>Basic computer literacy (Microsoft Word, Excel, PowerPoint)</li>
+         <li>Quick learner with strong attention to detail</l>
         </ul>
     </section>
 
-    <section class="box">
-        <h2>HOBBIES</h2>
+    <section class="box" id="hobbies">
+    <h2>HOBBIES</h2>
         <ul>
-            <li>Gaming</li>
+            <li>Playing strategy and online games</li>
             <li>Watching Movies</li>
             <li>Listening to Music</li>
             <li>Traveling</li>
+            <li>Sports and fitness activities</li>
         </ul>
     </section>
 
 </div>
 
 <!-- ACHIEVEMENTS -->
-<section class="achievements">
+<section class="achievements" id="achievements">
     <h2>ACHIEVEMENTS</h2>
 
+
     <ul>
-        <li>Completed Java Activities</li>
-        <li>Created Portfolio Website</li>
+        <li>Adapted successfully to the college learning environment and responsibilities.</li>
+        <li>Typing master - G12 (1st place) </li>
         <li>Participated in School Projects</li>
+        <li>With Honors ( G11 - G12 )</li>
+        <li>Completed work immersion training and gained practical workplace experience.</li>
     </ul>
 </section>
 
 <!-- CONTACT -->
-<section class="contact">
+<section class="contact" id="contact">
     <h2>CONTACT</h2>
 
     <p>Email: clydedevocionponio@gmail.com</p>
-    <p>Facebook: facebook.com/clyde</p>
+    <p>Facebook: Clyde Devocion Ponio</p>
     <p>GitHub: github.com/clyde</p>
+     <p>Mobile:09626082834</p>
 </section>
 
 <button class="contact-btn" onclick="contactMe()">
@@ -268,11 +280,15 @@
 
 <script>
 function showInfo(){
-    alert("I am a BSIT student passionate about Web Development and Website Design.");
+    alert("My name is Clyde Devocion Ponio, and I am a first-year Bachelor of Science in Information Technology (BSIT) student. I am passionate about learning new technologies and improving my skills in computer systems, programming, and digital design. As a student, I am hardworking, responsible, and eager to gain knowledge and experience that will help me grow both academically and professionally. I enjoy exploring technology-related topics, creating digital projects, and working collaboratively with others. I am a quick learner who is always willing to take on new challenges and develop my problem-solving abilities. My goal is to continuously improve my technical skills and become a competent IT professional in the future.");
 }
 
 function contactMe(){
-    alert("Email: clydedevocionponio@gmail.com");
+    alert("Email: clydedevocionponio@gmail.com\n" +
+        "Facebook: Clyde Devocion Ponio\n" +
+        "GitHub: github.com/clyde\n" +
+        "Mobile: 09626082834"
+    );
 }
 
 function toggleTheme(){
@@ -286,6 +302,7 @@ function toggleTheme(){
         btn.innerText = "Dark Mode";
     }
 }
+
 </script>
 
 </body>

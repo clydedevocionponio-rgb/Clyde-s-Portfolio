@@ -13,4 +13,4 @@ function toggleTheme() {
         btn.innerText = "Dark Mode";
     }
 }
-function contactMe() {alert("Email: clydedevocionponio@gmail.com");}
+
